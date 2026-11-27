@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#006b68">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>KHƯT 2 – Hồ sơ vay</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>BIDV Hà Nội – Phòng KHƯT 2</h1><div id="who">Chuẩn hóa hồ sơ vay vốn</div></header>
+<main id="main"></main>
+<div id="actions"></div>
+<nav id="nav" hidden>
+  <button data-tab="info">Khách hàng</button><button data-tab="scan">Quét</button>
+  <button data-tab="tree">Cây hồ sơ</button><button data-tab="check">Checklist</button>
+</nav>
+<div id="overlay" hidden></div>
+<div id="toast" role="status"></div>
+<input id="pick" type="file" multiple accept="image/*,application/pdf" hidden>
+<input id="snap" type="file" accept="image/*" capture="environment" hidden>
+<script src="pdf-lib.min.js"></script>
+<script src="jszip.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
